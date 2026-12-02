@@ -77,14 +77,6 @@ More improvements planned:
 I focus on consistent progress instead of random commits.  
 Every commit represents structured learning.
 
----
-
-## Long Term Vision
-
-- Work in Japan or international engineering teams
-- Build production-level backend systems
-- Contribute to open-source infrastructure projects
-- Release independent system-level projects
 
 ---
 
